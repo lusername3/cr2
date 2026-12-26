@@ -1,4 +1,12 @@
-﻿.venv/
+﻿git reset
+@"
+.venv/Include/
+.venv/Lib/
+.venv/Scripts/
+.venv/CACHEDIR.TAG
+.venv/pyvenv.cfg
+.idea/
 __pycache__/
 *.pyc
-.env
+app.log
+"@ | Out-File -Encoding utf8 .gitignore

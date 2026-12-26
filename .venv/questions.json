@@ -1,0 +1,142 @@
+[
+  {
+    "ru": {
+      "q": "Какова вычислительная сложность бинарного поиска в худшем случае?",
+      "options": ["O(n)", "O(n²)", "O(log n)", "O(1)"]
+    },
+    "en": {
+      "q": "What is the worst-case time complexity of binary search?",
+      "options": ["O(n)", "O(n²)", "O(log n)", "O(1)"]
+    },
+    "answer": 2
+  },
+  {
+    "ru": {
+      "q": "Какое обязательное условие требуется для работы бинарного поиска?",
+      "options": [
+        "Только чётные числа",
+        "Массив отсортирован",
+        "Длина — степень двойки",
+        "Нет отрицательных чисел"
+      ]
+    },
+    "en": {
+      "q": "What is a mandatory prerequisite for binary search?",
+      "options": [
+        "Only even numbers",
+        "The array is sorted",
+        "Length is a power of two",
+        "No negative numbers"
+      ]
+    },
+    "answer": 1
+  },
+  {
+    "ru": {
+      "q": "Какова вычислительная сложность сортировки пузырьком в худшем случае?",
+      "options": ["O(n²)", "O(log n)", "O(n)", "O(1)"]
+    },
+    "en": {
+      "q": "What is the worst-case time complexity of bubble sort?",
+      "options": ["O(n²)", "O(log n)", "O(n)", "O(1)"]
+    },
+    "answer": 0
+  },
+  {
+    "ru": {
+      "q": "Какая сложность соответствует доступу к элементу списка Python по индексу?",
+      "options": ["O(n)", "O(log n)", "O(1)", "O(n log n)"]
+    },
+    "en": {
+      "q": "What is the time complexity of accessing a Python list element by index?",
+      "options": ["O(n)", "O(log n)", "O(1)", "O(n log n)"]
+    },
+    "answer": 2
+  },
+  {
+    "ru": {
+      "q": "Какая средняя сложность у встроенного метода list.sort() в Python?",
+      "options": ["O(n²)", "O(n log n)", "O(n)", "O(log n)"]
+    },
+    "en": {
+      "q": "What is the average time complexity of Python's built-in list.sort()?",
+      "options": ["O(n²)", "O(n log n)", "O(n)", "O(log n)"]
+    },
+    "answer": 1
+  },
+  {
+    "ru": {
+      "q": "В чём главное преимущество линейного поиска перед бинарным?",
+      "options": [
+        "Меньшая сложность в худшем случае",
+        "Не требует предварительной сортировки",
+        "Всегда работает за O(1)",
+        "Не использует память"
+      ]
+    },
+    "en": {
+      "q": "What is the main advantage of linear search over binary search?",
+      "options": [
+        "Lower worst-case complexity",
+        "Does not require sorted data",
+        "Always runs in O(1)",
+        "Uses zero memory"
+      ]
+    },
+    "answer": 1
+  },
+  {
+    "ru": {
+      "q": "Какая средняя сложность поиска ключа в словаре (dict) в Python?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"]
+    },
+    "en": {
+      "q": "What is the average lookup complexity for a key in a Python dict?",
+      "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"]
+    },
+    "answer": 0
+  },
+  {
+    "ru": {
+      "q": "Сколько максимум шагов нужно бинарному поиску в отсортированном списке из 1024 элементов?",
+      "options": ["10", "100", "512", "1024"]
+    },
+    "en": {
+      "q": "What is the maximum number of steps for binary search on 1024 sorted elements?",
+      "options": ["10", "100", "512", "1024"]
+    },
+    "answer": 0
+  },
+  {
+    "ru": {
+      "q": "Какая структура из collections подходит для очереди (FIFO) с быстрым удалением из начала?",
+      "options": ["list", "tuple", "deque", "set"]
+    },
+    "en": {
+      "q": "Which collections type fits a FIFO queue with fast pops from the front?",
+      "options": ["list", "tuple", "deque", "set"]
+    },
+    "answer": 2
+  },
+  {
+    "ru": {
+      "q": "Что гарантированно происходит после первого полного прохода сортировки пузырьком?",
+      "options": [
+        "Весь массив отсортирован",
+        "Максимум встаёт в конец массива",
+        "Удаляются дубликаты",
+        "Порядок становится обратным"
+      ]
+    },
+    "en": {
+      "q": "What is guaranteed after the first full pass of bubble sort?",
+      "options": [
+        "The entire array is sorted",
+        "The maximum moves to the end",
+        "Duplicates are removed",
+        "Order becomes reversed"
+      ]
+    },
+    "answer": 1
+  }
+]

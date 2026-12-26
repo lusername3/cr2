@@ -1,0 +1,32 @@
+[
+  {
+    "ru": {
+      "title": "Тема 1. Понятие алгоритма и O-нотация",
+      "content": "Алгоритм — конечная последовательность шагов для решения задачи.\n\n• O(1) — доступ к элементу списка по индексу.\n• O(log n) — бинарный поиск.\n• O(n) — линейный перебор.\n• O(n²) — сортировка пузырьком."
+    },
+    "en": {
+      "title": "Topic 1. Algorithms and Big O Notation",
+      "content": "An algorithm is a finite sequence of steps to solve a problem.\n\n• O(1) — access a list element by index.\n• O(log n) — binary search.\n• O(n) — linear scan.\n• O(n²) — bubble sort."
+    }
+  },
+  {
+    "ru": {
+      "title": "Тема 2. Сортировка пузырьком",
+      "content": "Сравнивает соседние элементы и меняет их местами, если левый больше правого.\n\n• Сложность в худшем случае: O(n²)\n• Дополнительная память: O(1)"
+    },
+    "en": {
+      "title": "Topic 2. Bubble Sort",
+      "content": "Compares adjacent elements and swaps them if the left element is greater than the right one.\n\n• Worst-case time complexity: O(n²)\n• Auxiliary space: O(1)"
+    }
+  },
+  {
+    "ru": {
+      "title": "Тема 3. Линейный и бинарный поиск",
+      "content": "Линейный поиск идёт по списку подряд за O(n). Бинарный поиск делит отсортированный массив пополам за O(log n)."
+    },
+    "en": {
+      "title": "Topic 3. Linear and Binary Search",
+      "content": "Linear search checks elements sequentially in O(n). Binary search splits a sorted array in half at each step in O(log n)."
+    }
+  }
+]
